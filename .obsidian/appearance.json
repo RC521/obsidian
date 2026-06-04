@@ -1,0 +1,8 @@
+{
+  "accentColor": "#ffffff",
+  "cssTheme": "Tokyo Night",
+  "enabledCssSnippets": [
+    "c-syntax"
+  ],
+  "theme": "obsidian"
+}

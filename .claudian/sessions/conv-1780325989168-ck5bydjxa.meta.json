@@ -1,0 +1,23 @@
+{
+  "id": "conv-1780325989168-ck5bydjxa",
+  "providerId": "claude",
+  "title": "Build second brain with AI admin",
+  "titleGenerationStatus": "success",
+  "createdAt": 1780325989172,
+  "updatedAt": 1780480056850,
+  "lastResponseAt": 1780480056850,
+  "sessionId": "c78ff204-7dcd-4841-a996-8cc7c9021c8c",
+  "providerState": {
+    "providerSessionId": "c78ff204-7dcd-4841-a996-8cc7c9021c8c"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 3595,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 99072,
+    "contextWindow": 200000,
+    "contextTokens": 102667,
+    "percentage": 51,
+    "contextWindowIsAuthoritative": true
+  }
+}
